@@ -1,0 +1,6 @@
+ABUSE_IP_API_URL = "https://api.abuseipdb.com/api/v2"
+CENSYS_API_URL = "https://api.platform.censys.io/v3/global"
+VIRUSTOTAL_API_URL = "https://www.virustotal.com/api/v3"
+WAZUH_API_URL = "https://172.23.96.49:55000"
+WAZUH_INDEXER_URL = "https://172.23.96.49:9200"
+WHATCMS_API_URL = "https://whatcms.org/API"

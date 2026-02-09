@@ -1,0 +1,1 @@
+export { getHostInformation } from "./hostInformation";

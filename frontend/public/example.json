@@ -1,0 +1,266 @@
+{
+    "version": "",
+    "title": "Prueba",
+    "colors": [
+        {
+            "id": "color1",
+            "value": "#a5b8f3"
+        },
+        {
+            "id": "color2",
+            "value": "#bbadfb"
+        },
+        {
+            "id": "color3",
+            "value": "#f4eb8e"
+        },
+        {
+            "id": "color4",
+            "value": "#f0aca9"
+        },
+        {
+            "id": "color5",
+            "value": "#fad6ac"
+        },
+        {
+            "id": "color6",
+            "value": "#a8dc9d"
+        },
+        {
+            "id": "color7",
+            "value": "#b3e5e3"
+        }
+    ],
+    "icons": [
+        {
+            "id": "vm",
+            "name": "Virtual Machine",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/vm.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "switch-module",
+            "name": "Switch",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/switch-module.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "storage",
+            "name": "Storage",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/storage.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "router",
+            "name": "Router",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/router.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "office",
+            "name": "Office",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/office.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "loadbalancer",
+            "name": "Load Balancer",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/loadbalancer.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "laptop",
+            "name": "Laptop",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/laptop.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "firewall",
+            "name": "Firewall",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/firewall.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "dns",
+            "name": "DNS",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/dns.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "desktop",
+            "name": "Desktop",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/desktop.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "cloud",
+            "name": "Cloud",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/cloud.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        },
+        {
+            "id": "server",
+            "name": "Server",
+            "url": "https://isoflow-public.s3.eu-west-2.amazonaws.com/icons/server.svg",
+            "collection": "Networking",
+            "isIsometric": true
+        }
+    ],
+    "items": [
+        {
+            "id": "b469a412-08c2-4711-a9a5-946847e909b8",
+            "name": "Untitled",
+            "icon": "switch-module"
+        },
+        {
+            "id": "d43eb4dd-4729-4b0d-a76d-0831e15f47dd",
+            "name": "Untitled",
+            "icon": "router"
+        },
+        {
+            "id": "a251a66f-2ad3-4d94-9cb4-45d8d601ed20",
+            "name": "Untitled",
+            "icon": "router"
+        },
+        {
+            "id": "32ea385e-14ba-4d29-96a1-0629d9c262e9",
+            "name": "Router de borde",
+            "icon": "router"
+        },
+        {
+            "id": "2d79fe42-19f2-48e0-b611-a6ee5dfa0875",
+            "name": "Medicina",
+            "icon": "office"
+        },
+        {
+            "id": "b0e19c6c-c323-41f7-aa69-78a3f236895d",
+            "name": "Lenguas",
+            "icon": "office"
+        },
+        {
+            "id": "fb6ded0b-7268-42af-bb00-edab90d25675",
+            "name": "Ciencias Quimicas",
+            "icon": "office"
+        },
+        {
+            "id": "a2da19d8-1b1f-4c85-ad9f-9425117a50c4",
+            "name": "Untitled",
+            "icon": "switch-module"
+        },
+        {
+            "id": "cbc9c99e-59e3-4f84-8046-d254736374af",
+            "name": "Bal2",
+            "icon": "loadbalancer"
+        },
+        {
+            "id": "7f5a6e88-4238-41d6-9a78-70741ff49331",
+            "name": "Nube de servidores",
+            "icon": "cloud"
+        },
+        {
+            "id": "c06783bb-40af-4636-a4d0-46d0507643f6",
+            "name": "DNS-1",
+            "icon": "dns"
+        },
+        {
+            "id": "3ac11652-97ea-4c7c-be4c-9261805d28fa",
+            "name": "Wordpress nodo 1",
+            "icon": "vm",
+            "description": "<p>Ip: 172.23.18.13</p><p>hostname: wordpress-ms-nodo-1.psi.unc.edu.ar</p><p>network: 172.23.16.0/24</p><p>dependencia: PSI NUBE DE SERVIDORES VIRTUALES IPS PRIVADAS</p><p>owner: psi.iass@unc.edu.ar</p>"
+        }
+    ],
+    "views": [
+        {
+            "name": "Untitled view",
+            "items": [
+                {
+                    "labelHeight": 100,
+                    "id": "3ac11652-97ea-4c7c-be4c-9261805d28fa",
+                    "tile": {
+                        "x": 5,
+                        "y": -6
+                    }
+                },
+                {
+                    "labelHeight": 80,
+                    "id": "7f5a6e88-4238-41d6-9a78-70741ff49331",
+                    "tile": {
+                        "x": 1,
+                        "y": -6
+                    }
+                }
+            ],
+            "connectors": [
+                {
+                    "id": "a6aabcc4-283a-4d29-9bcc-c5b6549f4c56",
+                    "color": "color1",
+                    "anchors": [
+                        {
+                            "id": "a34af66a-1cf3-42ae-863c-cf1148f4cc04",
+                            "ref": {
+                                "item": "7f5a6e88-4238-41d6-9a78-70741ff49331"
+                            }
+                        },
+                        {
+                            "id": "05e4f387-d2f2-4716-86c4-5441f14e87f0",
+                            "ref": {
+                                "item": "3ac11652-97ea-4c7c-be4c-9261805d28fa"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "rectangles": [
+                {
+                    "id": "7ffb9ff9-4d9a-416a-a597-1c13154de60d",
+                    "color": "color1",
+                    "from": {
+                        "x": 9,
+                        "y": -4
+                    },
+                    "to": {
+                        "x": 4,
+                        "y": -8
+                    }
+                },
+                {
+                    "id": "2e4e67dc-dd8a-43ad-b8af-e8d0cc0d1adf",
+                    "color": "color1",
+                    "from": {
+                        "x": 4,
+                        "y": -4
+                    },
+                    "to": {
+                        "x": 4,
+                        "y": -4
+                    }
+                }
+            ],
+            "textBoxes": [
+                {
+                    "orientation": "X",
+                    "fontSize": 0.6,
+                    "content": "PSI NUBE DE SERVIDORES",
+                    "id": "c45b34f2-6437-4525-b730-e2a2b479a106",
+                    "tile": {
+                        "x": 2,
+                        "y": -9
+                    }
+                }
+            ],
+            "id": "67bbc331-401b-451d-bf90-87ab7c22ac09",
+            "lastUpdated": "2025-09-26T13:56:17.376Z"
+        }
+    ]
+}
